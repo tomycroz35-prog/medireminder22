@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediReminder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app-container">
+    <h1>💊 MediReminder</h1>
+    <form id="medForm">
+      <input type="text" id="medicineName" placeholder="Medicine Name" required>
+      <input type="time" id="medicineTime" required>
+      <button type="submit">Add Reminder</button>
+    </form>
+    <ul id="reminderList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
